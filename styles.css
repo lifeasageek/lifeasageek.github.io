@@ -167,14 +167,12 @@ button.chip { cursor: pointer; font-family: inherit; }
 .people-cols ul { list-style: none; }
 .people-cols li { font-size: 14.5px; padding: 3px 0; color: var(--ink); }
 .alum { padding: 6px 0; border-bottom: 1px dotted var(--line); font-size: 14.5px; }
-.alum-name, .alum-note { display: inline; }
 .alum:last-child { border-bottom: 0; }
-.alum-name { font-weight: 650; font-size: 14.5px; }
+.alum-name { font-weight: 650; }
 .alum-name a { color: var(--ink); }
 .alum-name a:hover { color: var(--accent); }
-.alum-deg { color: var(--faint); font-weight: 400; font-size: 13.5px; margin-left: 6px; }
-.alum-note { color: var(--muted); font-size: 13.5px; }
-.alum-note::before { content: "·"; margin: 0 8px 0 4px; color: var(--faint); }
+.alum-now { color: var(--muted); margin-left: 6px; }
+.alum-past { color: var(--faint); font-size: 13.5px; margin-left: 2px; }
 
 /* ---------- generic rows (teaching, service) ---------- */
 .row { display: flex; gap: 18px; padding: 9px 0; border-bottom: 1px dotted var(--line); font-size: 15px; align-items: baseline; }
