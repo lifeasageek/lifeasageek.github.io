@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script src="i18n.js"></script>
 </head>
 <body>
 
@@ -32,11 +33,13 @@
 <main id="top">
   <div class="hero">
     <div>
-      <h1>Byoungyoung Lee <span class="kr">이병영</span></h1>
+      <h1><span class="en">Byoungyoung Lee <span class="kr">이병영</span></span><span class="ko" lang="ko">이병영 <span class="kr">Byoungyoung Lee</span></span></h1>
       <p class="role">
-        Professor, <a href="http://ece.snu.ac.kr/en">Electrical &amp; Computer Engineering</a><br>
+        <span class="en">Professor, <a href="http://ece.snu.ac.kr/en">Electrical &amp; Computer Engineering</a><br>
         <a href="http://en.snu.ac.kr">Seoul National University</a><br>
-        Director of the <a href="https://compsec.snu.ac.kr">CompSec Lab</a><br>
+        Director of the <a href="https://compsec.snu.ac.kr">CompSec Lab</a><br></span>
+        <span class="ko" lang="ko"><a href="https://ece.snu.ac.kr">서울대학교 전기·정보공학부</a> 교수<br>
+        <a href="https://compsec.snu.ac.kr">CompSec 연구실</a> 책임교수<br></span>
         <a href="mailto:byoungyoung@snu.ac.kr">byoungyoung@snu.ac.kr</a>
       </p>
       <div class="hero-links">
@@ -47,52 +50,66 @@
     </div>
   </div>
 
-  <p class="bio">
+  <p class="bio en">
     I work on <strong>systems security</strong> — attack mitigation, vulnerability finding, and
     confidential computing — spanning kernels, browsers, and trusted hardware.
     My recent focus is <strong>AI agent security</strong>: studying realistic attacks on LLM-based
     agents, such as prompt and data injection, and building principled defenses against them.
     <a href="https://compsec.snu.ac.kr/research/">More on our research →</a>
   </p>
+  <p class="bio ko" lang="ko">
+    커널, 브라우저, 신뢰 실행 하드웨어 전반에서 공격 완화, 취약점 탐지, 기밀 컴퓨팅 등
+    <strong>시스템 보안</strong>을 연구하고 있습니다. 최근에는 <strong>AI 에이전트 보안</strong>에 집중하여,
+    프롬프트 주입과 데이터 주입처럼 LLM 기반 에이전트를 노리는 현실적인 공격을 분석하고
+    이를 원칙적으로 막는 방어 기법을 만들고 있습니다.
+    <a href="https://compsec.snu.ac.kr/research/">연구 더 보기 →</a>
+  </p>
 
   <div class="areas" id="research" style="margin-top:22px; scroll-margin-top:70px">
     <div class="area">
       <h3>AI Agent Security</h3>
-      <p>Realistic attacks on LLM-based agents — prompt and data injection — and principled defenses like <a href="https://lifeasageek.github.io/papers/dualview.pdf">DualView</a> and <a href="https://lifeasageek.github.io/papers/pfi.pdf">Prompt Flow Integrity</a>.</p>
+      <p class="en">Realistic attacks on LLM-based agents — prompt and data injection — and principled defenses like <a href="https://lifeasageek.github.io/papers/dualview.pdf">DualView</a> and <a href="https://lifeasageek.github.io/papers/pfi.pdf">Prompt Flow Integrity</a>.</p>
+      <p class="ko" lang="ko">프롬프트 주입, 데이터 주입 등 LLM 기반 에이전트에 대한 현실적인 공격과 <a href="https://lifeasageek.github.io/papers/dualview.pdf">DualView</a>, <a href="https://lifeasageek.github.io/papers/pfi.pdf">Prompt Flow Integrity</a> 같은 원칙적인 방어 기법.</p>
     </div>
     <div class="area">
       <h3>Systems &amp; Kernel Security</h3>
-      <p>Fuzzing, concurrency bugs, and exploit mitigation across OS kernels and browsers — <a href="https://lifeasageek.github.io/papers/jeong-razzer.pdf">Razzer</a>, <a href="https://lifeasageek.github.io/papers/ozz.pdf">OZZ</a>, <a href="https://lifeasageek.github.io/papers/petal.pdf">PeTAL</a>, <a href="https://github.com/compsec-snu/dmguard">DMGuard</a>, <a href="https://lifeasageek.github.io/papers/tiktag.pdf">TikTag</a>.</p>
+      <p class="en">Fuzzing, concurrency bugs, and exploit mitigation across OS kernels and browsers — <a href="https://lifeasageek.github.io/papers/jeong-razzer.pdf">Razzer</a>, <a href="https://lifeasageek.github.io/papers/ozz.pdf">OZZ</a>, <a href="https://lifeasageek.github.io/papers/petal.pdf">PeTAL</a>, <a href="https://github.com/compsec-snu/dmguard">DMGuard</a>, <a href="https://lifeasageek.github.io/papers/tiktag.pdf">TikTag</a>.</p>
+      <p class="ko" lang="ko">OS 커널과 브라우저를 대상으로 한 퍼징, 동시성 버그 탐지, 익스플로잇 완화 — <a href="https://lifeasageek.github.io/papers/jeong-razzer.pdf">Razzer</a>, <a href="https://lifeasageek.github.io/papers/ozz.pdf">OZZ</a>, <a href="https://lifeasageek.github.io/papers/petal.pdf">PeTAL</a>, <a href="https://github.com/compsec-snu/dmguard">DMGuard</a>, <a href="https://lifeasageek.github.io/papers/tiktag.pdf">TikTag</a>.</p>
     </div>
     <div class="area">
       <h3>Confidential Computing</h3>
-      <p>Trusted execution and data protection for cloud and ML pipelines — <a href="https://lifeasageek.github.io/papers/dlbox.pdf">DLBox</a>, <a href="https://lifeasageek.github.io/papers/ahmad-obliviate.pdf">Obliviate</a>, <a href="https://lifeasageek.github.io/papers/seo-sgx-shield.pdf">SGX-Shield</a>, <a href="https://lifeasageek.github.io/papers/teemate.pdf">TEEMATE</a>.</p>
+      <p class="en">Trusted execution and data protection for cloud and ML pipelines — <a href="https://lifeasageek.github.io/papers/dlbox.pdf">DLBox</a>, <a href="https://lifeasageek.github.io/papers/ahmad-obliviate.pdf">Obliviate</a>, <a href="https://lifeasageek.github.io/papers/seo-sgx-shield.pdf">SGX-Shield</a>, <a href="https://lifeasageek.github.io/papers/teemate.pdf">TEEMATE</a>.</p>
+      <p class="ko" lang="ko">클라우드와 머신러닝 파이프라인을 위한 신뢰 실행 환경과 데이터 보호 — <a href="https://lifeasageek.github.io/papers/dlbox.pdf">DLBox</a>, <a href="https://lifeasageek.github.io/papers/ahmad-obliviate.pdf">Obliviate</a>, <a href="https://lifeasageek.github.io/papers/seo-sgx-shield.pdf">SGX-Shield</a>, <a href="https://lifeasageek.github.io/papers/teemate.pdf">TEEMATE</a>.</p>
     </div>
   </div>
 
-  <div class="callout">
+  <div class="callout en">
     <strong>To prospective students:</strong> I'm looking for motivated students in systems or
     security research. If you're interested in working with me, please reach out at
     <a href="mailto:byoungyoung@snu.ac.kr">byoungyoung@snu.ac.kr</a>.
+  </div>
+  <div class="callout ko" lang="ko">
+    <strong>연구실 지원을 희망하는 학생께:</strong> 시스템 및 보안 연구에 열정 있는 학생을 찾고 있습니다.
+    함께 연구하고 싶다면 <a href="mailto:byoungyoung@snu.ac.kr">byoungyoung@snu.ac.kr</a>로 연락 주세요.
   </div>
 
   <section id="news">
     <h2 class="sec">Research Updates</h2>
     <div class="news-item">
       <div class="news-date">Oct 2026</div>
-      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/mandu">Mandu</a>: open-source tool that hides your API keys and secrets from AI coding agents <span class="news-by">— Byoungyoung Lee</span></div>
+      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/mandu">Mandu</a>: <span class="en">open-source tool that hides your API keys and secrets from AI coding agents</span><span class="ko" lang="ko">AI 코딩 에이전트로부터 API 키와 비밀 정보를 숨겨 주는 오픈소스 도구</span> <span class="news-by">— Byoungyoung Lee</span></div>
     </div>
     <div class="news-item">
       <div class="news-date">Jul 2026</div>
-      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/agent-data-injection">Agent Data Injection</a>: an arbitrary click attack against web agents <span class="news-by">— Woohyuk Choi</span></div>
+      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/agent-data-injection">Agent Data Injection</a>: <span class="en">an arbitrary click attack against web agents</span><span class="ko" lang="ko">웹 에이전트를 노리는 임의 클릭 공격</span> <span class="news-by">— Woohyuk Choi</span></div>
     </div>
     <div class="news-item">
       <div class="news-date">Jul 2026</div>
-      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/dualview">DualView</a>: defending personal AI agents like OpenClaw against indirect prompt injection <span class="news-by">— Juhee Kim</span></div>
+      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/dualview">DualView</a>: <span class="en">defending personal AI agents like OpenClaw against indirect prompt injection</span><span class="ko" lang="ko">OpenClaw 같은 개인 AI 에이전트를 간접 프롬프트 주입으로부터 보호하기</span> <span class="news-by">— Juhee Kim</span></div>
     </div>
     <div class="news-item">
       <div class="news-date">Jun 2026</div>
-      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/badepoll">Bad Epoll</a>: the bug missed by Mythos <span class="news-by">— Jaeyoung Chung</span></div>
+      <div class="news-body"><a href="https://compsec.snu.ac.kr/blog/badepoll">Bad Epoll</a>: <span class="en">the bug missed by Mythos</span><span class="ko" lang="ko">Mythos가 놓친 버그</span> <span class="news-by">— Jaeyoung Chung</span></div>
     </div>
   </section>
 
@@ -126,7 +143,7 @@
       <div class="cofirst">⭑ co-first authors</div>
     </div>
     <div class="pub" data-area="ai systems">
-      <div class="pub-title"><span class="venue top">ICSE</span> DLPERF: Detecting Performance Regressions in DL Inference Engines via Path-Level Testing</div>
+      <div class="pub-title"><span class="venue top">ICSE</span> DLPerf: Detecting Performance Regressions in DL Inference Engines via Path-Level Testing</div>
       <div class="pub-authors">Junghyun Park, Suhwan Song, Woohyuk Choi, and Byoungyoung Lee</div>
       <div class="pub-meta">
         <span class="venue-full">IEEE/ACM International Conference on Software Engineering · to appear</span>
@@ -372,7 +389,7 @@
 </main>
 
 <footer class="sitefoot">
-  Byoungyoung Lee · Seoul National University ·
+  <span class="en">Byoungyoung Lee · Seoul National University ·</span><span class="ko" lang="ko">이병영 · 서울대학교 ·</span>
   <a href="mailto:byoungyoung@snu.ac.kr">byoungyoung@snu.ac.kr</a>
   <div style="margin-top:6px; font-size:12.5px;">Last updated on 2026-08-11.</div>
 </footer>

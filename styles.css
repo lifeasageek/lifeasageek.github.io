@@ -13,7 +13,7 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   background: var(--bg);
   color: var(--ink);
   line-height: 1.65;
@@ -162,17 +162,19 @@ button.chip { cursor: pointer; font-family: inherit; }
 .hl .yr { color: var(--faint); font-size: 13px; flex-shrink: 0; width: 62px; font-variant-numeric: tabular-nums; }
 
 /* ---------- people ---------- */
-.people-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-.people-cols h3 { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+.people-cols { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.people-cols h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
 .people-cols ul { list-style: none; }
-.people-cols li { font-size: 14.5px; padding: 4px 0; color: var(--ink); }
-.alum { padding: 12px 0; border-bottom: 1px dotted var(--line); }
+.people-cols li { font-size: 14.5px; padding: 3px 0; color: var(--ink); }
+.alum { padding: 6px 0; border-bottom: 1px dotted var(--line); font-size: 14.5px; }
+.alum-name, .alum-note { display: inline; }
 .alum:last-child { border-bottom: 0; }
-.alum-name { font-weight: 650; font-size: 15px; }
+.alum-name { font-weight: 650; font-size: 14.5px; }
 .alum-name a { color: var(--ink); }
 .alum-name a:hover { color: var(--accent); }
 .alum-deg { color: var(--faint); font-weight: 400; font-size: 13.5px; margin-left: 6px; }
-.alum-note { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+.alum-note { color: var(--muted); font-size: 13.5px; }
+.alum-note::before { content: "·"; margin: 0 8px 0 4px; color: var(--faint); }
 
 /* ---------- generic rows (teaching, service) ---------- */
 .row { display: flex; gap: 18px; padding: 9px 0; border-bottom: 1px dotted var(--line); font-size: 15px; align-items: baseline; }
@@ -207,4 +209,26 @@ footer.sitefoot {
   nav.topnav.open .nav-links a { padding: 9px 2px; font-size: 14.5px; border-top: 1px solid var(--line); }
   .row { flex-wrap: wrap; }
   .row .trail { text-align: left; }
+}
+
+/* ---------- language toggle (see i18n.js) ---------- */
+html[data-lang="ko"] .en { display: none !important; }
+html:not([data-lang="ko"]) .ko { display: none !important; }
+html.i18n-pending nav, html.i18n-pending main, html.i18n-pending footer { visibility: hidden; }
+html[lang="ko"] body { word-break: keep-all; }
+html[lang="ko"] .news-date { width: 92px; }
+.nav-links { margin-left: auto; }
+.lang-toggle {
+  display: inline-flex; flex-shrink: 0; padding: 2px; gap: 2px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  font: 700 11.5px/1 var(--font-head); letter-spacing: .02em; cursor: pointer;
+}
+.lang-toggle span { padding: 5px 8px; border-radius: 999px; color: var(--faint); }
+.lang-toggle span.on { background: var(--ink); color: #fff; }
+.lang-toggle:hover { border-color: #cbd5e1; }
+.lang-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .lang-toggle { order: 1; margin-left: auto; }
+  .nav-toggle { order: 2; }
+  .nav-links { order: 3; margin-left: 0; }
 }
