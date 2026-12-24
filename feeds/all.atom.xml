@@ -64,7 +64,7 @@ me, please contact me via
 &lt;/ul&gt;</content><category term="misc"></category></entry><entry><title>Publication (Conference)</title><link href="https://lifeasageek.github.io/publication-conference.html" rel="alternate"></link><published>2026-09-05T00:00:00-04:00</published><updated>2026-09-05T00:00:00-04:00</updated><author><name>Byoungyoung Lee (이병영)</name></author><id>tag:lifeasageek.github.io,2026-09-05:/publication-conference.html</id><summary type="html">&lt;h2&gt;2026&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;DMGuard: Safeguarding Kernels from Page-Use-After-Free Vulnerabilities (to appear)&lt;/strong&gt; &lt;strong&gt;[ &lt;a href="https://github.com/compsec-snu/dmguard"&gt;code&lt;/a&gt; ]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;DMGuard: Safeguarding Kernels from Physical-Page Use-After-Free Vulnerabilities (to appear)&lt;/strong&gt; &lt;strong&gt;[ &lt;a href="https://github.com/compsec-snu/dmguard"&gt;code&lt;/a&gt; ]&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Juhee Kim&amp;#11089;, Jaeyoung Chung&amp;#11089;, Dae R. Jeong, and Byoungyoung Lee&lt;/p&gt;
 &lt;p&gt;USENIX Security Symposium (&lt;strong&gt;Security&lt;/strong&gt;) 2026&lt;/p&gt;
@@ -77,7 +77,7 @@ me, please contact me via
 &lt;p&gt;Sihyun Roh, Woohyuk Choi, Jaeyoung Chung, Yoochan Lee, Suhwan Song …&lt;/p&gt;&lt;/blockquote&gt;&lt;/li&gt;&lt;/ul&gt;</summary><content type="html">&lt;h2&gt;2026&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;DMGuard: Safeguarding Kernels from Page-Use-After-Free Vulnerabilities (to appear)&lt;/strong&gt; &lt;strong&gt;[ &lt;a href="https://github.com/compsec-snu/dmguard"&gt;code&lt;/a&gt; ]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;DMGuard: Safeguarding Kernels from Physical-Page Use-After-Free Vulnerabilities (to appear)&lt;/strong&gt; &lt;strong&gt;[ &lt;a href="https://github.com/compsec-snu/dmguard"&gt;code&lt;/a&gt; ]&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Juhee Kim&amp;#11089;, Jaeyoung Chung&amp;#11089;, Dae R. Jeong, and Byoungyoung Lee&lt;/p&gt;
 &lt;p&gt;USENIX Security Symposium (&lt;strong&gt;Security&lt;/strong&gt;) 2026&lt;/p&gt;
